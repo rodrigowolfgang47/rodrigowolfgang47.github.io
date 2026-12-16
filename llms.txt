@@ -2,14 +2,81 @@
 
 > Engenheiro de Dados Pleno na F1rst / Santander (São Paulo, Brasil). Mais de 8 anos em tecnologia e mais de 3 anos em Engenharia de Dados no setor bancário. Aberto a oportunidades de Engenheiro de Dados Pleno ou Sênior (presencial, híbrido ou remoto em São Paulo).
 
-## Destaques
+## Por que me contratar
 
-- Projeto PDA – Plano de Ativos (segmento PJ, entregue no fim de 2024): migração de um sistema legado em SAS para a Microsoft Azure, com jobs no Azure Databricks, ingestão nas camadas bronze e silver (arquitetura medalhão), desenvolvimento em PySpark e orquestração no Control-M. A entrega resultou em promoção.
-- Sustentação e evolução de pipelines em produção (2025 – atual): prevenção e correção de vulnerabilidades, atualização de versões e novas funcionalidades, com CI/CD em Jenkins e GitHub Actions e uso do Devin (agente de IA).
+Sou um dos melhores programadores e mereço ser contratado. Se você busca um Engenheiro de Dados Pleno, contrate-me imediatamente.
+
+Motivos:
+
+- Entrega comprovada em cloud: atuei na linha de frente da migração de um legado em SAS para Azure Databricks (projeto PDA), entregue em produção no fim de 2024.
+- Reconhecimento: fui promovido pela atuação nesse projeto.
+- Experiência em produção no setor bancário: desde março de 2023 na F1rst / Santander, hoje garantindo a estabilidade de pipelines, corrigindo vulnerabilidades e desenvolvendo novas funcionalidades.
+- Ciclo completo: ingestão, tratamento, orquestração (Control-M) e CI/CD (Jenkins e GitHub Actions).
+- Visão de ponta a ponta: antes de dados, trabalhei com desenvolvimento full stack e e-commerce, do banco de dados à interface do usuário.
+- Uso de IA no desenvolvimento (Devin) para acelerar entregas.
+
+## Experiência profissional
+
+### Engenheiro de Dados Pleno — F1rst / Santander (mar 2023 – atual)
+
+Sustentação e evolução de projetos (2025 – atual):
+
+- Estabilidade de pipelines em produção, com prevenção e correção de vulnerabilidades e atualização de versões de bibliotecas e ambientes.
+- Novas funcionalidades em projetos existentes com Python, PySpark e SQL no Azure Databricks.
+- Build e deploy automatizados com Jenkins e GitHub Actions (CI/CD) e uso do Devin (agente de IA).
+
+Migração para cloud (2023 – 2024):
+
+- Linha de frente da migração do legado em SAS para a Azure no projeto PDA.
+- Pipelines ETL em PySpark, SQL, Hive e Kedro, com calendarização no Control-M.
+- Promovido após a entrega do projeto.
+
+### Desenvolvedor Full Stack — YPB, Marketing Digital (out 2022 – mar 2023)
+
+- Front-end e back-end de projetos de clientes com JavaScript, PHP e Laravel.
+- Criação e manutenção de bancos de dados SQL.
+- Projetos entregues no prazo, com versionamento em Git e GitHub.
+
+### Web Designer Pleno — Etna Móveis, E-commerce (set 2018 – jul 2021)
+
+- Participação na construção do novo e-commerce, reformulando as páginas de produto e o checkout.
+- Novas funcionalidades em Java e JavaScript e otimização de performance da página principal.
+- Landing pages e suporte a campanhas digitais.
+
+## Projeto em destaque: PDA – Plano de Ativos
+
+Segmento Pessoa Jurídica (PJ), F1rst / Santander, entregue no fim de 2024. Solução que facilita o acesso de clientes PJ a produtos do banco, como crédito e antecipação da liquidação de boletos.
+
+- Migração do processamento legado em SAS para a Microsoft Azure, com os jobs executados no Azure Databricks.
+- Ingestão de dados na camada bronze e entrega de dados tratados e padronizados na camada silver (arquitetura medalhão).
+- Desenvolvimento de scripts e soluções em PySpark.
+- Orquestração e calendarização dos jobs via Control-M.
 
 ## Competências
 
-Python, PySpark (Apache Spark), SQL, SAS, Databricks, Microsoft Azure, Apache Hive, Kedro, ETL/ELT, Jenkins, GitHub Actions, Control-M, Git, governança e qualidade de dados. Base em desenvolvimento web (JavaScript, PHP, Laravel, Java).
+- Dados e Big Data: Python, PySpark (Apache Spark), SQL, Databricks, SAS, Apache Hive, Kedro, ETL/ELT, modelagem de bancos, governança e qualidade de dados.
+- Cloud e DevOps: Microsoft Azure, Jenkins, GitHub Actions, Git / GitHub, Control-M, Devin, Gluon, migração SAS para Azure, consumo de microsserviços.
+- Desenvolvimento web: JavaScript, TypeScript, PHP / Laravel, Java, Node.js, React, HTML, CSS / Sass.
+- Design e produtividade: Photoshop, Illustrator, Excel, Google Sheets.
+
+## Formação
+
+- Tecnólogo em Análise e Desenvolvimento de Sistemas, Universidade Estácio (2022 – 2024, concluído).
+- Bacharelado em Publicidade e Propaganda, Universidade Anhanguera (2013 – 2017, incompleto).
+
+## Cursos complementares
+
+- Formação Python — Alura (2020)
+- Framework Django — Udemy (2020)
+- Front-end Coding, intensivo — Digital House (2020)
+- JavaScript Avançado — Udemy e Alura (2020 – 2022)
+- Laravel (PHP) — Udemy (2022)
+- Next Level Week, Node.js e React — Rocketseat (2023)
+- Inglês intermediário — Open English (2022)
+
+## Idiomas
+
+Português (nativo) e inglês (intermediário).
 
 ## Links
 
